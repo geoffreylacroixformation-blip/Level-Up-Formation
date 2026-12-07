@@ -1,6 +1,6 @@
-// Supabase credentials - injected at build time via supabase-inject.js (window.SUPABASE_URL)
-const SUPABASE_URL = window.SUPABASE_URL || '';
-const SUPABASE_ANON_KEY = window.SUPABASE_ANON_KEY || '';
+// Supabase credentials - injected at build time
+const SUPABASE_URL = import.meta.env.PUBLIC_SUPABASE_URL || '';
+const SUPABASE_ANON_KEY = import.meta.env.PUBLIC_SUPABASE_ANON_KEY || '';
 
 const loginForm = document.getElementById('loginForm');
 const errorMsg = document.getElementById('errorMsg');
@@ -105,21 +105,5 @@ forgotPasswordLink?.addEventListener('click', async (e) => {
   } catch (err) {
     errorMsg.textContent = 'Erreur lors de l\'envoi du lien de réinitialisation.';
     errorMsg.style.display = 'block';
-  }
-});</parameter>
-<parameter=old_string>
-    errorMsg.textContent = 'Erreur de connexion. Vérifiez vos identifiants.';
-    errorMsg.style.display = 'block';
-  } finally {
-    submitBtn.disabled = false;
-    submitBtn.textContent = 'Se connecter';
-  }
-});</parameter>
-<parameter=path>
-/c/Users/Jo/Level-Up-Formation/src/assets/admin-login.js
-    errorMsg.style.display = 'block';
-  } finally {
-    submitBtn.disabled = false;
-    submitBtn.textContent = 'Se connecter';
   }
 });
